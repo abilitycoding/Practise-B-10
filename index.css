@@ -1,0 +1,28 @@
+.Anna-University {
+    background-color: rgb(220, 130, 13);
+    padding: 30px;
+}
+
+.Mechanical-Department {
+    background-color: brown;
+}
+
+.Computer-Science-Department {
+    background-color: chartreuse;
+}
+
+/* p {
+    color: blue;
+} */
+
+#roll3625001 {
+    background-color: blue;
+}
+
+#roll3625002 {
+    background-color: green;
+}
+
+#roll3625003 {
+    background-color: red;
+}
