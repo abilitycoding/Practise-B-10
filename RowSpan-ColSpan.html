@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tables</title>
+    <style>
+      table {
+        border: 2px solid black;
+        border-collapse: collapse;
+        width: 100%;
+      }
+      th,
+      td {
+        border: 2px solid black;
+      }
+      td {
+        padding: 10px;
+        width: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 14x7 -->
+    <table>
+      <tr style="height: 40px">
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+      </tr>
+      <tr>
+        <td colspan="6"></td>
+        <td colspan="9"></td>
+      </tr>
+      <tr>
+        <td colspan="9"></td>
+        <td colspan="6"></td>
+      </tr>
+      <tr>
+        <td colspan="6" rowspan="2"></td>
+        <td colspan="9"></td>
+      </tr>
+      <tr>
+        <td colspan="9"></td>
+      </tr>
+      <tr>
+        <td colspan="5" rowspan="3"></td>
+        <td colspan="5"></td>
+        <td colspan="5" rowspan="3"></td>
+      </tr>
+      <tr>
+        <td colspan="5"></td>
+      </tr>
+      <tr>
+        <td colspan="5"></td>
+      </tr>
+      <tr>
+        <td colspan="6"></td>
+        <td colspan="3"></td>
+        <td colspan="6"></td>
+      </tr>
+      <tr style="height: 40px">
+        <td colspan="3" rowspan="2"></td>
+        <td colspan="3" rowspan="5"></td>
+        <td rowspan="2"></td>
+        <td rowspan="2"></td>
+        <td rowspan="2"></td>
+        <td colspan="3" rowspan="5"></td>
+        <td colspan="3" rowspan="2"></td>
+      </tr>
+      <tr></tr>
+      <tr>
+        <td colspan="3"></td>
+        <td colspan="3" rowspan="3"></td>
+        <td colspan="3"></td>
+      </tr>
+      <tr>
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+      </tr>
+      <tr>
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+      </tr>
+      <tr>
+        <td colspan="5"></td>
+        <td colspan="5"></td>
+        <td colspan="5"></td>
+      </tr>
+    </table>
+  </body>
+</html>
